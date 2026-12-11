@@ -7,7 +7,9 @@
 </head>
 <body>
     <?php
-    echo "Olá, mundo!";
+    include './conexao.php';
+    echo "<p>Olá, mundo!</p>";
+
     $idade = 25;
     if ($idade >= 18) {
         echo "<p>Você é maior de idade, pode votar.</p>";
